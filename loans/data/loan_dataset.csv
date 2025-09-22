@@ -1,0 +1,501 @@
+marital_status,education,employment_status,loan_amount,income,approved
+Yes,Out from University,Yes,16708.57,14633.44,1
+No,Not Educated,Yes,19042.31,13026.14,1
+Yes,Out from University,No,17679.52,12505.43,0
+No,Out from University,No,14085.05,16967.8,0
+Yes,WASSCE,Yes,5079.82,10736.92,1
+No,Not Educated,Yes,15796.67,11409.97,1
+Yes,University,No,19480.69,741.29,0
+No,Out from University,No,11247.68,11551.55,0
+No,University,Yes,8270.0,5126.58,1
+No,Out from University,Yes,8463.13,6301.75,1
+Yes,Out from University,Yes,14576.18,2560.19,0
+Yes,University,No,18736.82,19110.31,0
+No,University,Yes,14828.76,2306.56,0
+Yes,University,No,4777.3,3865.45,0
+No,Out from University,No,19788.17,1844.14,0
+Yes,WASSCE,No,11309.53,20227.48,0
+Yes,Not Educated,Yes,8871.67,24269.36,1
+No,WASSCE,Yes,14928.48,5661.93,1
+Yes,University,Yes,11056.16,8460.54,1
+Yes,Out from University,No,4928.84,16939.53,0
+Yes,Not Educated,Yes,12647.98,6173.58,1
+No,Not Educated,No,11077.03,6689.44,0
+Yes,University,Yes,15101.68,17518.89,1
+No,WASSCE,Yes,3312.35,5528.6,1
+Yes,Not Educated,No,8966.57,9542.92,0
+Yes,Out from University,Yes,15025.86,19966.59,1
+No,Out from University,No,7364.65,18894.0,0
+No,Out from University,Yes,10330.85,24679.7,1
+Yes,WASSCE,Yes,16555.96,17311.57,1
+No,University,No,10255.66,1301.53,0
+Yes,WASSCE,No,11451.47,7750.1,0
+No,University,Yes,4691.53,17292.93,1
+No,Not Educated,Yes,10769.45,7384.12,1
+Yes,WASSCE,Yes,19523.62,18528.09,1
+No,University,Yes,1778.15,22234.65,1
+Yes,WASSCE,No,13928.27,19246.59,0
+No,Out from University,No,12079.28,9957.5,0
+Yes,Out from University,Yes,18741.99,2276.02,0
+Yes,WASSCE,No,11207.84,24513.73,0
+Yes,Not Educated,No,3549.18,11707.67,0
+Yes,University,Yes,15654.65,18416.23,1
+Yes,University,Yes,19072.17,19901.63,1
+Yes,WASSCE,No,11206.6,3145.84,0
+No,WASSCE,Yes,14617.11,13504.75,1
+Yes,Out from University,Yes,6250.93,11737.77,1
+No,Out from University,No,694.11,22983.47,0
+No,Out from University,Yes,16033.16,1080.74,0
+Yes,Not Educated,Yes,17141.56,2373.76,0
+No,WASSCE,Yes,2069.72,14284.06,1
+Yes,WASSCE,Yes,9438.53,20438.52,1
+No,Not Educated,No,14450.35,19179.74,0
+No,WASSCE,Yes,13323.87,7141.59,1
+No,University,No,19846.6,19123.94,0
+Yes,University,Yes,14210.89,7637.96,1
+No,Out from University,Yes,6446.79,13940.5,1
+No,WASSCE,Yes,1232.75,9162.72,1
+No,University,No,15757.85,22786.27,0
+No,University,No,17647.14,10895.61,0
+Yes,WASSCE,Yes,19169.68,18949.72,1
+No,Out from University,Yes,1112.29,19790.49,1
+Yes,Out from University,Yes,4629.76,22328.63,1
+Yes,Not Educated,No,16859.18,16703.02,0
+Yes,Not Educated,No,19583.61,14961.07,0
+Yes,WASSCE,No,18978.0,9867.26,0
+No,University,No,3836.56,23674.78,0
+Yes,WASSCE,No,12696.68,24011.57,0
+Yes,University,No,8944.35,9517.93,0
+Yes,University,Yes,19519.2,13820.33,1
+Yes,University,Yes,6227.03,21947.72,1
+No,Not Educated,No,15249.86,1563.86,0
+No,Not Educated,No,11957.65,11529.0,0
+Yes,Not Educated,Yes,12514.1,1756.12,0
+No,WASSCE,No,19215.41,16942.04,0
+No,Out from University,No,5584.29,24310.62,0
+No,University,Yes,12473.27,3056.85,0
+Yes,Not Educated,No,2936.62,21448.87,0
+No,WASSCE,Yes,16154.23,7179.17,1
+No,Out from University,No,11007.89,11727.73,0
+Yes,Out from University,No,4423.45,12509.95,0
+Yes,Out from University,Yes,19648.98,18903.28,1
+No,Out from University,No,14527.2,1181.87,0
+No,University,No,4266.98,11052.35,0
+Yes,WASSCE,Yes,17361.41,16332.26,1
+Yes,Out from University,No,12629.36,11563.11,0
+No,Out from University,No,7200.76,17606.77,0
+No,Not Educated,Yes,18664.41,24473.71,1
+Yes,University,Yes,12998.57,15452.61,1
+No,Not Educated,No,4671.06,2828.74,0
+Yes,WASSCE,Yes,5948.13,20899.48,1
+No,Not Educated,Yes,754.23,10379.07,1
+Yes,WASSCE,Yes,6336.43,13062.58,1
+Yes,WASSCE,No,6795.65,4243.38,0
+No,University,Yes,14662.04,24627.13,1
+No,Out from University,No,14203.21,5347.81,0
+Yes,Not Educated,Yes,15316.7,22358.6,1
+Yes,Not Educated,No,4292.11,5484.23,0
+No,Out from University,No,12305.08,5566.67,0
+No,Out from University,No,2753.4,17033.7,0
+No,University,No,7869.54,2908.39,0
+Yes,WASSCE,No,11129.62,12588.21,0
+Yes,Not Educated,Yes,1045.79,21268.8,1
+Yes,Out from University,Yes,18753.99,3442.1,0
+Yes,University,No,307.06,13129.54,0
+No,Not Educated,Yes,15203.58,23997.94,1
+No,WASSCE,Yes,11196.22,11912.87,1
+No,Not Educated,Yes,10256.63,17250.57,1
+No,WASSCE,No,7518.33,4593.91,0
+No,University,No,15732.51,21768.99,0
+Yes,University,Yes,9820.73,14325.03,1
+Yes,Out from University,No,3936.29,10007.4,0
+No,WASSCE,No,14584.62,947.07,0
+No,Not Educated,Yes,2454.34,16149.71,1
+Yes,Not Educated,No,16705.56,19609.71,0
+Yes,Out from University,Yes,4972.98,14923.81,1
+No,WASSCE,Yes,13883.28,24960.33,1
+Yes,WASSCE,No,19584.09,19774.79,0
+Yes,Out from University,Yes,5012.05,17860.41,1
+No,WASSCE,Yes,123.6,23575.55,1
+Yes,University,No,5053.88,9624.08,0
+No,University,Yes,16888.89,22599.0,1
+No,Out from University,No,18880.83,4586.47,0
+Yes,Out from University,No,12890.58,18771.94,0
+No,Out from University,No,2445.7,7872.97,0
+Yes,University,Yes,8372.43,13422.99,1
+Yes,Out from University,No,5200.18,11937.54,0
+Yes,Not Educated,No,14964.13,18060.48,0
+Yes,WASSCE,Yes,4210.13,16345.26,1
+No,Not Educated,No,1765.48,13520.5,0
+Yes,WASSCE,No,10191.4,24189.83,0
+No,Out from University,Yes,11570.12,19842.94,1
+Yes,University,No,861.27,6555.89,0
+No,Not Educated,No,11635.31,12947.73,0
+Yes,Out from University,No,18283.36,11704.57,0
+No,Out from University,No,9324.09,8380.63,0
+Yes,Out from University,No,6556.33,4563.25,0
+No,Not Educated,No,8724.72,20718.82,0
+No,University,Yes,8523.91,19962.56,1
+Yes,University,No,9905.83,10049.86,0
+Yes,Not Educated,Yes,18748.82,19214.84,1
+Yes,Not Educated,Yes,13506.36,6704.53,1
+Yes,Not Educated,No,9321.03,14845.14,0
+Yes,Not Educated,No,6063.3,15136.06,0
+No,University,Yes,15615.31,3129.48,0
+Yes,Out from University,No,865.9,6775.88,0
+No,Out from University,Yes,17773.98,811.62,0
+Yes,WASSCE,No,7773.33,6284.92,0
+Yes,Out from University,No,2358.02,12348.25,0
+Yes,Not Educated,No,9824.56,18513.49,0
+Yes,Not Educated,No,13025.42,19538.58,0
+Yes,Not Educated,Yes,3997.15,9041.06,1
+Yes,WASSCE,Yes,15761.38,7608.92,1
+Yes,University,No,16937.02,1084.07,0
+Yes,Not Educated,No,12996.92,13560.86,0
+Yes,WASSCE,Yes,9143.25,5403.55,1
+Yes,Out from University,Yes,1738.38,10463.18,1
+Yes,WASSCE,Yes,13722.67,23242.78,1
+Yes,Not Educated,No,19298.16,22208.6,0
+No,Not Educated,Yes,15945.15,4762.28,0
+Yes,WASSCE,No,5570.85,24029.62,0
+No,University,No,198.9,24228.22,0
+No,Not Educated,Yes,7810.28,14940.26,1
+Yes,University,Yes,19340.79,22888.22,1
+No,Out from University,Yes,8720.32,23111.3,1
+Yes,University,Yes,17994.03,15487.04,1
+Yes,WASSCE,No,8537.96,10958.31,0
+Yes,Out from University,Yes,8373.05,15888.09,1
+Yes,Not Educated,Yes,3779.38,11975.92,1
+Yes,University,No,19199.24,13747.11,0
+Yes,Not Educated,Yes,6284.95,19684.81,1
+No,University,Yes,1196.39,4070.14,0
+Yes,Out from University,No,2077.25,17993.54,0
+Yes,University,No,10039.42,18160.05,0
+No,Not Educated,No,16589.1,22561.6,0
+No,Out from University,No,5620.35,8369.85,0
+Yes,Not Educated,Yes,5060.56,8110.48,1
+Yes,University,No,4810.33,2332.35,0
+Yes,Out from University,No,15872.08,22956.47,0
+Yes,Not Educated,No,17024.37,7534.07,0
+No,University,Yes,612.9,23153.05,1
+No,WASSCE,Yes,7983.0,8971.37,1
+No,Not Educated,No,10189.03,7135.89,0
+Yes,WASSCE,No,4861.15,8162.55,0
+Yes,Out from University,Yes,789.39,719.81,0
+Yes,Not Educated,Yes,14629.97,6163.57,1
+Yes,WASSCE,No,16822.47,9327.87,0
+Yes,Out from University,No,4439.72,13358.92,0
+Yes,WASSCE,No,9686.39,8367.64,0
+No,Not Educated,Yes,1858.8,5164.57,1
+Yes,University,Yes,4784.19,14982.88,1
+Yes,WASSCE,Yes,2299.9,10197.12,1
+No,Out from University,No,5855.88,3050.93,0
+No,Out from University,No,3998.11,15105.46,0
+Yes,Not Educated,Yes,12846.28,12968.38,1
+No,Out from University,Yes,11964.04,13861.33,1
+No,Out from University,No,11849.81,2886.56,0
+No,Not Educated,No,12019.71,2532.32,0
+Yes,WASSCE,Yes,12367.91,1517.36,0
+No,Not Educated,No,2919.88,6495.3,0
+No,Not Educated,Yes,11154.14,2977.25,0
+No,Out from University,Yes,496.94,734.11,0
+Yes,Out from University,Yes,6288.61,11161.64,1
+No,University,Yes,16235.21,9493.39,1
+No,WASSCE,No,11750.16,2428.45,0
+No,WASSCE,No,4015.04,5373.87,0
+Yes,University,Yes,16989.27,20952.83,1
+No,University,No,12649.96,13873.41,0
+No,University,Yes,19461.27,17855.1,1
+No,University,Yes,6793.79,24445.37,1
+Yes,Out from University,Yes,1736.59,7225.97,1
+No,Out from University,Yes,9633.58,7664.41,1
+Yes,University,Yes,8975.5,22816.73,1
+Yes,University,No,4208.73,6812.14,0
+No,WASSCE,Yes,15713.96,7450.49,1
+No,WASSCE,No,13279.13,4495.53,0
+No,University,Yes,8282.56,3867.3,0
+Yes,Not Educated,Yes,1022.66,5600.36,1
+No,WASSCE,Yes,8329.94,9133.48,1
+No,University,No,4079.29,9032.32,0
+Yes,Not Educated,No,673.55,11724.99,0
+Yes,Out from University,No,11233.01,15697.48,0
+Yes,University,No,3663.03,5476.28,0
+Yes,WASSCE,No,10745.91,17837.12,0
+No,WASSCE,No,11039.24,24663.25,0
+No,University,Yes,13123.15,1249.95,0
+Yes,WASSCE,No,13052.83,2157.48,0
+Yes,WASSCE,No,13488.37,12391.87,0
+No,University,No,5764.87,19185.78,0
+No,Not Educated,No,4118.87,18569.61,0
+No,Not Educated,No,2729.16,8016.82,0
+Yes,Out from University,Yes,13065.67,6060.96,1
+Yes,Not Educated,Yes,3413.14,20284.05,1
+No,WASSCE,No,8648.39,2657.92,0
+No,Out from University,Yes,7185.81,12873.84,1
+Yes,University,Yes,11345.13,22006.25,1
+Yes,Not Educated,Yes,995.52,691.83,0
+Yes,Out from University,Yes,10688.45,3031.9,0
+Yes,University,No,12397.91,9009.44,0
+No,Not Educated,No,7336.03,12959.13,0
+Yes,Out from University,Yes,4226.85,13093.58,1
+No,Not Educated,No,11365.58,11600.48,0
+No,University,No,5542.47,9410.59,0
+No,University,Yes,16900.11,13809.58,1
+Yes,Out from University,Yes,2082.86,7410.53,1
+No,Out from University,Yes,11022.83,6940.41,1
+No,WASSCE,Yes,301.03,11361.65,1
+Yes,WASSCE,No,8330.41,19734.48,0
+No,WASSCE,Yes,8264.93,6435.87,1
+No,University,Yes,5358.11,11460.13,1
+No,University,No,18258.92,14215.22,0
+Yes,University,Yes,13950.46,3549.73,0
+No,Not Educated,Yes,18359.23,2526.13,0
+No,University,No,7621.06,9901.29,0
+No,Out from University,Yes,15530.01,15523.46,1
+Yes,WASSCE,No,6984.06,19884.15,0
+Yes,WASSCE,No,7211.84,12250.21,0
+Yes,Not Educated,Yes,7949.96,18145.65,1
+Yes,Out from University,Yes,5737.05,10411.99,1
+Yes,Not Educated,Yes,9387.03,15962.82,1
+Yes,University,Yes,6711.91,7512.54,1
+Yes,Not Educated,Yes,10386.89,16254.98,1
+Yes,WASSCE,No,14756.39,12975.17,0
+Yes,Not Educated,No,14668.22,7271.62,0
+No,Out from University,Yes,10584.92,19521.56,1
+Yes,University,Yes,983.96,23293.12,1
+No,Not Educated,No,4621.92,14186.97,0
+Yes,Not Educated,No,10882.9,8793.28,0
+Yes,Not Educated,No,14379.88,17140.6,0
+No,University,No,18713.97,4860.73,0
+Yes,University,No,17506.25,18836.18,0
+No,WASSCE,Yes,2803.01,13005.33,1
+No,Out from University,No,10247.81,2548.17,0
+No,University,Yes,17985.25,23354.21,1
+No,Not Educated,Yes,7456.31,24541.86,1
+No,Not Educated,Yes,19812.65,24846.9,1
+No,University,No,12090.1,15906.29,0
+Yes,WASSCE,Yes,1937.14,10016.58,1
+No,University,No,2511.33,24740.73,0
+No,Out from University,Yes,11094.79,3164.32,0
+No,University,Yes,16382.29,20398.74,1
+No,Not Educated,No,11427.19,14570.87,0
+No,University,No,9360.49,15581.22,0
+No,WASSCE,No,6305.55,15812.35,0
+Yes,Out from University,Yes,790.25,7004.23,1
+No,Not Educated,No,9810.44,6712.01,0
+Yes,WASSCE,No,12426.01,13489.19,0
+No,University,Yes,5585.42,19204.61,1
+Yes,WASSCE,No,18140.48,24677.7,0
+Yes,WASSCE,Yes,15947.92,12759.64,1
+Yes,University,Yes,16376.41,17815.67,1
+No,Not Educated,Yes,14988.71,14891.91,1
+No,University,No,10055.07,10383.32,0
+No,WASSCE,Yes,3417.76,22747.16,1
+No,WASSCE,No,11759.85,8186.1,0
+Yes,Out from University,No,6864.36,4684.67,0
+Yes,University,No,11872.41,12764.92,0
+Yes,University,Yes,3977.5,11671.49,1
+No,University,Yes,5650.71,5421.05,1
+No,Out from University,No,7779.76,8170.03,0
+No,WASSCE,No,5778.29,22354.11,0
+Yes,WASSCE,No,17897.51,21254.98,0
+Yes,Not Educated,Yes,14888.65,17313.18,1
+Yes,Not Educated,Yes,9337.12,3146.4,0
+No,University,Yes,1551.44,14956.78,1
+Yes,WASSCE,No,7282.91,22935.98,0
+Yes,University,Yes,17617.09,12222.53,1
+No,WASSCE,No,12056.56,22176.06,0
+Yes,Not Educated,Yes,1789.92,14058.4,1
+Yes,University,No,2113.44,18953.55,0
+No,WASSCE,Yes,4612.22,2381.03,0
+Yes,Out from University,Yes,4478.91,2975.66,0
+No,University,Yes,2110.91,19310.13,1
+Yes,WASSCE,No,13164.17,15486.53,0
+No,University,No,12651.65,1289.13,0
+Yes,University,Yes,17585.46,7178.14,1
+No,Out from University,Yes,4147.82,13041.86,1
+No,University,No,1031.89,15109.08,0
+Yes,WASSCE,Yes,11252.85,16738.65,1
+Yes,WASSCE,No,17728.3,10922.7,0
+No,WASSCE,No,4335.62,9364.93,0
+No,WASSCE,Yes,19080.75,4209.07,0
+Yes,Out from University,Yes,19547.27,15297.57,1
+Yes,Not Educated,No,8084.36,1400.7,0
+No,Out from University,No,6722.91,7711.39,0
+No,University,No,6737.22,11988.59,0
+No,WASSCE,No,17391.27,20967.35,0
+Yes,Out from University,No,15309.36,20117.56,0
+Yes,WASSCE,No,14788.62,3518.41,0
+No,University,Yes,3270.5,13569.04,1
+No,WASSCE,Yes,9574.79,20744.68,1
+No,University,Yes,8151.37,1931.03,0
+Yes,Out from University,No,11658.57,20481.41,0
+No,University,Yes,12586.11,10076.2,1
+No,WASSCE,No,16948.9,13454.6,0
+No,Not Educated,No,8120.68,6919.94,0
+No,WASSCE,Yes,15761.67,6672.93,1
+Yes,Out from University,No,14733.87,9679.54,0
+Yes,University,No,19164.66,9035.66,0
+Yes,WASSCE,Yes,16073.65,13426.02,1
+Yes,Out from University,No,19713.91,23308.94,0
+No,Not Educated,No,8043.4,4699.74,0
+No,WASSCE,No,16909.8,24449.82,0
+Yes,WASSCE,Yes,17540.3,24436.91,1
+No,WASSCE,No,11229.99,24554.47,0
+No,University,No,358.51,19369.77,0
+Yes,WASSCE,Yes,10936.69,1723.7,0
+Yes,WASSCE,No,9716.96,8469.16,0
+Yes,WASSCE,No,8312.23,20813.61,0
+No,Not Educated,No,5650.43,9038.08,0
+No,University,Yes,2118.38,24750.81,1
+Yes,Not Educated,Yes,8006.87,9348.26,1
+No,Not Educated,Yes,1131.34,24188.24,1
+No,University,Yes,9574.85,14577.94,1
+Yes,Not Educated,No,1420.62,957.46,0
+Yes,University,No,4241.86,24192.73,0
+No,WASSCE,No,14251.89,2615.39,0
+No,Out from University,Yes,17124.54,6274.37,1
+No,Out from University,No,5326.35,1334.21,0
+Yes,University,Yes,5753.88,18039.37,1
+Yes,Out from University,Yes,15446.09,3459.99,0
+No,WASSCE,No,3803.57,4797.05,0
+No,Out from University,No,5468.18,8294.97,0
+Yes,Out from University,No,5873.07,10676.92,0
+No,Not Educated,Yes,3451.49,12897.82,1
+Yes,WASSCE,Yes,4409.5,20569.27,1
+No,WASSCE,Yes,10510.16,24159.71,1
+Yes,University,No,14623.85,4141.08,0
+Yes,Out from University,No,7432.64,15712.21,0
+Yes,Out from University,Yes,6280.21,10102.66,1
+Yes,WASSCE,Yes,7489.5,22456.65,1
+Yes,Out from University,No,3235.71,2716.26,0
+No,Out from University,Yes,17547.9,24349.37,1
+Yes,University,Yes,17986.79,3321.81,0
+No,University,No,17587.07,23599.36,0
+Yes,Out from University,No,15563.13,9952.04,0
+No,Not Educated,No,1707.77,13878.62,0
+Yes,Out from University,No,7508.3,1366.11,0
+Yes,WASSCE,Yes,11937.27,16032.54,1
+Yes,Out from University,Yes,1485.82,19305.1,1
+No,University,No,5574.55,13924.09,0
+No,Not Educated,No,3584.71,22247.2,0
+No,WASSCE,Yes,14800.38,19960.13,1
+No,Out from University,No,7466.45,4809.34,0
+No,University,No,2204.96,16909.41,0
+No,University,No,18619.96,22247.96,0
+Yes,University,Yes,11956.24,8141.1,1
+Yes,University,Yes,18759.65,9728.5,1
+Yes,Out from University,No,17460.02,20366.56,0
+Yes,Not Educated,Yes,11750.66,22820.19,1
+No,University,No,15902.61,11469.46,0
+No,University,No,11239.42,3253.02,0
+No,Out from University,Yes,15160.58,4199.64,0
+Yes,WASSCE,No,792.78,24119.73,0
+No,Not Educated,Yes,7386.02,5020.8,1
+Yes,Not Educated,Yes,1640.82,16232.3,1
+Yes,Not Educated,No,15213.06,2989.23,0
+Yes,Out from University,No,4213.4,19823.44,0
+No,Not Educated,No,7518.23,7960.96,0
+Yes,University,Yes,12537.07,11113.17,1
+No,Not Educated,Yes,3222.91,9707.08,1
+No,Out from University,No,18690.7,2887.01,0
+Yes,Out from University,Yes,11092.04,21725.39,1
+Yes,WASSCE,No,18417.07,1925.82,0
+No,Not Educated,No,19824.95,3934.77,0
+No,University,Yes,12171.96,13463.91,1
+No,Out from University,Yes,2594.45,17048.56,1
+No,University,No,7209.08,518.53,0
+Yes,Not Educated,No,12417.0,19262.43,0
+Yes,Not Educated,No,10280.02,20402.46,0
+Yes,Not Educated,No,412.17,12159.57,0
+Yes,Out from University,No,1873.7,17048.91,0
+Yes,Not Educated,Yes,11646.11,15233.43,1
+Yes,WASSCE,No,3843.56,13568.11,0
+Yes,WASSCE,Yes,19616.95,22361.74,1
+Yes,Out from University,Yes,2364.62,18419.98,1
+No,WASSCE,Yes,18468.25,10221.1,1
+Yes,University,No,6651.49,22198.33,0
+No,University,No,8281.58,21451.08,0
+No,Not Educated,No,16753.93,1840.19,0
+No,WASSCE,No,4710.94,11139.04,0
+No,University,No,12657.69,19918.48,0
+No,University,No,8974.12,19903.13,0
+Yes,WASSCE,Yes,17629.31,2425.08,0
+No,University,Yes,6458.22,1389.29,0
+No,Out from University,No,16458.75,13151.7,0
+Yes,WASSCE,No,19535.14,17432.68,0
+No,University,No,14632.56,7985.3,0
+Yes,Not Educated,No,11702.02,1329.66,0
+Yes,University,No,5626.79,3183.88,0
+No,University,Yes,5103.5,6966.98,1
+No,Not Educated,Yes,15077.67,9850.52,1
+Yes,University,Yes,6195.68,18332.46,1
+No,Out from University,Yes,18372.19,10723.3,1
+No,University,No,7745.75,17781.11,0
+Yes,Not Educated,Yes,335.2,18597.82,1
+No,Out from University,Yes,6412.16,5678.94,1
+Yes,University,No,14035.48,10801.9,0
+Yes,Out from University,Yes,17138.66,1590.56,0
+No,WASSCE,No,11486.63,18422.75,0
+Yes,University,Yes,12741.04,11876.36,1
+No,Not Educated,Yes,2832.5,11932.39,1
+No,WASSCE,Yes,19669.24,13736.96,1
+No,WASSCE,No,15011.0,3827.05,0
+No,Out from University,Yes,15839.67,11951.28,1
+Yes,WASSCE,Yes,14574.31,8533.09,1
+No,Not Educated,No,12650.36,8840.79,0
+No,Not Educated,Yes,17587.03,21181.38,1
+No,WASSCE,No,19361.63,7417.87,0
+Yes,University,Yes,4070.91,22635.64,1
+No,University,Yes,9709.31,21318.56,1
+No,Out from University,Yes,18457.37,24805.13,1
+No,Not Educated,No,3571.3,23294.35,0
+Yes,Out from University,No,10438.86,16356.61,0
+Yes,University,Yes,4611.89,8719.84,1
+Yes,Out from University,Yes,12497.92,10569.4,1
+Yes,Not Educated,No,6198.1,12274.67,0
+Yes,Not Educated,Yes,16866.99,11181.7,1
+Yes,University,No,10431.56,6564.83,0
+No,University,Yes,19723.07,15675.39,1
+No,Out from University,Yes,388.7,17262.18,1
+No,Not Educated,Yes,6331.67,16404.87,1
+No,University,Yes,14080.37,16640.17,1
+Yes,University,Yes,5928.51,24416.86,1
+Yes,Out from University,Yes,9121.24,7113.66,1
+No,Out from University,Yes,1851.68,6212.05,1
+Yes,University,No,17390.97,751.01,0
+No,Out from University,No,12183.01,3725.56,0
+Yes,University,No,13679.6,16613.75,0
+No,Out from University,No,348.75,2548.25,0
+Yes,University,Yes,2060.04,18645.77,1
+No,University,No,5413.19,5398.65,0
+No,WASSCE,No,6254.3,3563.51,0
+No,Out from University,Yes,1335.12,6955.22,1
+Yes,Out from University,No,8561.57,4577.38,0
+No,University,Yes,15853.09,22440.89,1
+Yes,University,No,4438.48,4059.44,0
+No,WASSCE,Yes,11493.51,4738.11,0
+No,Not Educated,No,4206.53,21439.82,0
+Yes,Not Educated,Yes,3095.94,12070.62,1
+No,University,No,19760.0,13328.39,0
+Yes,University,No,11501.67,7058.62,0
+No,WASSCE,Yes,2904.26,9452.91,1
+No,University,No,8045.71,17509.38,0
+Yes,Out from University,Yes,8694.67,2069.4,0
+Yes,Out from University,Yes,2554.7,15006.08,1
+No,Out from University,Yes,18749.38,3241.74,0
+No,Out from University,Yes,2503.21,20742.17,1
+Yes,WASSCE,No,6387.19,11074.38,0
+No,Not Educated,Yes,1399.81,2721.57,0
+Yes,Out from University,Yes,18528.02,13994.23,1
+No,Not Educated,Yes,3955.59,13252.34,1
+No,University,No,18412.28,13339.91,0
+Yes,Not Educated,No,11964.17,21108.65,0
+Yes,Not Educated,No,2604.74,14874.41,0
+No,University,Yes,2148.64,23183.86,1
+Yes,Out from University,Yes,9589.65,10621.5,1
+No,Not Educated,No,3128.09,1393.69,0
+Yes,WASSCE,Yes,13593.44,20144.17,1
+No,University,No,4118.19,18988.06,0
+Yes,WASSCE,No,19658.82,22480.68,0
+Yes,University,No,11564.68,2274.58,0

@@ -1,0 +1,35 @@
+<!-- loans/templates/loans/login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - EcoBank</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+  <div class="bg-white p-10 rounded-lg shadow-lg w-full max-w-md">
+    <h2 class="text-2xl font-bold mb-5 text-center">Login</h2>
+    {% if messages %}
+      <ul>
+        {% for message in messages %}
+          <li class="text-red-500">{{ message }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    <form method="POST">
+      {% csrf_token %}
+      <div class="mb-4">
+        <label class="form-label">Username</label>
+        <input type="text" name="username" class="form-control" required>
+      </div>
+      <div class="mb-4">
+        <label class="form-label">Password</label>
+        <input type="password" name="password" class="form-control" required>
+      </div>
+      <button type="submit" class="btn btn-green w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700">Login</button>
+    </form>
+    <p class="mt-4 text-center">Don't have an account? <a href="{% url 'signup' %}" class="text-green-600">Sign Up</a></p>
+  </div>
+</body>
+</html>
